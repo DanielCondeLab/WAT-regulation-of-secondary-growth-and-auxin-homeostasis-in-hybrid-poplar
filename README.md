@@ -1,7 +1,6 @@
-# WAT Regulation of Secondary Growth and Auxin Homeostasis in Hybrid Poplar 
----
+# An intracellular auxin rheostat fine-tunes growth and wood patterning in poplar
+Murillo, J., Rodrigo, M., Piedrabuena-Díaz, A., Triozzi, P. M., Allona, I., Perales, M., Wabnik, K., & Conde, D. (2026). An intracellular auxin rheostat fine-tunes growth and wood patterning in poplar [Preprint]. Research Square. https://doi.org/10.21203/rs.3.rs-10386641/v1
 
-DOI:
 ## Overview
 
 This repository contains the complete computational pipeline to analyze gene expression and functional enrichment in **Populus tremula × alba HAP2** 
@@ -13,11 +12,13 @@ The workflow integrates:
 - Cell-type deconvolution (**BayesPrism**)
 - Functional enrichment (**ORA GO (topGO); GSEA KEGG (clusterProfiler)**)
 
-**Note**: OrthoFinder usage is not covered in this repository, but the configuration file used in the analysis is provided.
+**Notes**: 
+- OrthoFinder usage is not covered in this repository, but the configuration file used in the analysis is provided. 
+- The scripts used to implement and run the intracellular auxin rheostat ODE model are provided in this repository but are not documented in the README.
 
 ---
 
-## Pipeline Scheme 
+## Transcriptomic Pipeline Scheme 
 <img width="1394" height="816" alt="image" src="https://github.com/user-attachments/assets/9d6a8a5b-c811-4be6-9a8e-30c90d8f1027" />
 
 
