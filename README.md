@@ -1,5 +1,5 @@
 # An intracellular auxin rheostat fine-tunes growth and wood patterning in poplar
-Murillo, J., Rodrigo, M., Piedrabuena-Díaz, A., Triozzi, P. M., Allona, I., Perales, M., Wabnik, K., & Conde, D. (2026). An intracellular auxin rheostat fine-tunes growth and wood patterning in poplar [Preprint]. Research Square. https://doi.org/10.21203/rs.3.rs-10386641/v1
+Murillo, J., Rodrigo, M., Piedrabuena-Díaz, A., Triozzi, P. M., Allona, I., Perales, M., Wabnik, K., & Conde, D. (2026). An intracellular auxin rheostat fine-tunes growth and wood patterning in poplar [Preprint]. Research Square. [![DOI](https://img.shields.io/badge/DOI-10.21203%2Frs.3.rs--10386641%2Fv1-blue)](https://doi.org/10.21203/rs.3.rs-10386641/v1)
 
 ## Overview
 
